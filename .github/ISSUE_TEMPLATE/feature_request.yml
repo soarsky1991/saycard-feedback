@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest an improvement or new capability.
+title: "[Idea]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-idea
+    attributes:
+      label: What would you like SayCard to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this problem affect you?
+      options:
+        - Every day
+        - A few times a week
+        - A few times a month
+        - Rarely
+    validations:
+      required: true
+  - type: input
+    id: device-ios
+    attributes:
+      label: Device + iOS version
+      placeholder: iPhone 15 Pro, iOS 26.0
+    validations:
+      required: true

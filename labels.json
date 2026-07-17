@@ -1,0 +1,32 @@
+[
+  {
+    "name": "bug",
+    "color": "D73A4A",
+    "description": "Something is broken or behaves unexpectedly."
+  },
+  {
+    "name": "writing-quality",
+    "color": "5319E7",
+    "description": "Generated writing needs improvement."
+  },
+  {
+    "name": "enhancement",
+    "color": "A2EEEF",
+    "description": "A proposed product improvement."
+  },
+  {
+    "name": "needs-info",
+    "color": "FBCA04",
+    "description": "More detail is needed to triage this issue."
+  },
+  {
+    "name": "wont-fix",
+    "color": "FFFFFF",
+    "description": "This will not be addressed."
+  },
+  {
+    "name": "shipped",
+    "color": "0E8A16",
+    "description": "This feedback is addressed in a released build."
+  }
+]

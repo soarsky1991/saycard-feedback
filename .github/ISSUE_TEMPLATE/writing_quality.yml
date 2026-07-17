@@ -1,0 +1,51 @@
+name: Writing-quality feedback
+description: A generated caption, reply, or workflow result was not useful.
+title: "[Writing]: "
+labels:
+  - writing-quality
+body:
+  - type: markdown
+    attributes:
+      value: Use a made-up, non-sensitive example. Do not paste private messages or content.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool did you use?
+      options:
+        - Caption
+        - Reply
+        - Workflow
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: What did you ask SayCard to write?
+      description: Use a made-up, non-sensitive example.
+      placeholder: A casual caption for a coffee-shop photo.
+    validations:
+      required: true
+  - type: checkboxes
+    id: what-was-off
+    attributes:
+      label: What was off about the result?
+      options:
+        - label: Too generic
+        - label: Wrong tone
+        - label: Factually incorrect
+        - label: Something else
+    validations:
+      required: true
+  - type: textarea
+    id: ideal-output
+    attributes:
+      label: What would an ideal output do differently?
+    validations:
+      required: true
+  - type: input
+    id: device-ios
+    attributes:
+      label: Device + iOS version
+      placeholder: iPhone 15 Pro, iOS 26.0
+    validations:
+      required: true

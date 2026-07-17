@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Join the SayCard TestFlight beta
+    url: "https://testflight.apple.com/join/uUT5BGem"
+    about: Use TestFlight to install SayCard before reporting beta feedback.
